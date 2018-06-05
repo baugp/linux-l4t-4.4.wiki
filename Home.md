@@ -12,3 +12,7 @@ This is a master repository for Linux Kernel for Tegra that has different branch
 3. [LI-JETSON-KIT-IMX274M12(-D/-T)](https://leopardimaging.com/product/li-jetson-kit-imx274m12-x/)
    * **l4t-r28.1** : working
    * **l4t-r28.2** : working (untested)
+4. Merged branch `li-imx274_ca378_hdmi2csi` has support for all devices above. However, the DTB needs to be compiled separately per CSI device by switching the following "hardware" submodules to their corresponding branch.
+   * hardware/nvidia/platform/t18x/common
+   * hardware/nvidia/platform/t18x/quill
+   * hardware/nvidia/platform/t210/jetson
